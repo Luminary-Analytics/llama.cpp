@@ -1,3 +1,10 @@
+> **Luminary Analytics development fork.** This checkout is for development
+> and evaluation. The release links and badges below refer to upstream.
+> Inherited publishing workflows are disabled here. Use Python 3.11 or later
+> for this fork's conversion tools and install the matching requirements
+> in an isolated environment. Report fork-specific security concerns
+> [privately](https://github.com/Luminary-Analytics/llama.cpp/security/advisories/new).
+
 # llama.cpp
 
 ![llama.cpp](https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg)
